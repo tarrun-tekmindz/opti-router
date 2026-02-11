@@ -1,0 +1,13 @@
+---
+export const prerender = true;
+
+import Layout from '../layouts/Layout.astro';
+import App from '../App';
+import '../index.css';
+---
+
+<Layout title="OptiRoute - Smart Tour Planning">
+  <div id="root">
+    <App client:only="react" />
+  </div>
+</Layout>

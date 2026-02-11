@@ -1,0 +1,21 @@
+staff_id,name,base_latitude,base_longitude,city,state
+STF001,Dinesh Shah,19.08424,72.878814,Mumbai,Maharashtra
+STF002,Ganesh Menon,19.075007,72.883144,Mumbai,Maharashtra
+STF003,Vijay Rao,19.084093,72.887337,Mumbai,Maharashtra
+STF004,Geeta Joshi,19.075431,72.882613,Mumbai,Maharashtra
+STF005,Amit Reddy,28.604596,77.213065,Delhi,Delhi
+STF006,Sarita Pillai,28.61444,77.198708,Delhi,Delhi
+STF007,Suresh Das,28.614328,77.207173,Delhi,Delhi
+STF008,Rekha Mehta,28.619689,77.216541,Delhi,Delhi
+STF009,Pooja Kumar,12.975837,77.602968,Bangalore,Karnataka
+STF010,Mahesh Singh,12.971616,77.599704,Bangalore,Karnataka
+STF011,Sunita Reddy,12.970341,77.603112,Bangalore,Karnataka
+STF012,Rekha Mehta,13.081172,80.268912,Chennai,Tamil Nadu
+STF013,Rajesh Rao,13.078492,80.27516,Chennai,Tamil Nadu
+STF014,Ramesh Pillai,13.079128,80.268472,Chennai,Tamil Nadu
+STF015,Ramesh Nair,17.384955,78.479488,Hyderabad,Telangana
+STF016,Ganesh Kumar,17.382968,78.488541,Hyderabad,Telangana
+STF017,Pooja Reddy,17.389054,78.481371,Hyderabad,Telangana
+STF018,Mahesh Nair,22.569466,88.35913,Kolkata,West Bengal
+STF019,Rajesh Pillai,22.578124,88.360183,Kolkata,West Bengal
+STF020,Kavita Kumar,22.573612,88.370489,Kolkata,West Bengal

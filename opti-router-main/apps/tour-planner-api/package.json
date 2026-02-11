@@ -1,0 +1,19 @@
+{
+  "name": "tour-planner-api",
+  "version": "1.0.0",
+  "description": "Tour Plan Optimization Backend API",
+  "scripts": {
+    "install": "uv sync",
+    "install:prod": "uv sync --no-dev",
+    "dev": "uv run uvicorn api.app:app --reload --port 8000",
+    "start": "uv run uvicorn api.app:app --port 8000",
+    "generate-data": "uv run python generate_sample_data.py",
+    "optimize": "uv run python main.py",
+    "test": "uv run pytest tests/ -v",
+    "test:watch": "uv run pytest tests/ -v -f",
+    "lint": "uv run ruff check .",
+    "lint:fix": "uv run ruff check --fix .",
+    "format": "uv run ruff format .",
+    "clean": "rm -rf .venv __pycache__ .pytest_cache .ruff_cache"
+  }
+}

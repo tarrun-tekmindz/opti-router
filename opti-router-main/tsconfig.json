@@ -1,0 +1,14 @@
+{
+  "compilerOptions": {
+    "baseUrl": ".",
+    "jsx": "react-jsx",
+    "esModuleInterop": true,
+    "allowSyntheticDefaultImports": true,
+    "moduleResolution": "bundler",
+    "module": "ESNext",
+    "paths": {
+      "@elements": ["packages/elements/src/index.ts"],
+      "@elements/*": ["packages/elements/src/*"]
+    }
+  }
+}

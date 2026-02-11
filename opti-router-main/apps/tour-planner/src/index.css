@@ -1,0 +1,64 @@
+@config "../tailwind.config.ts";
+@import "tailwindcss";
+
+@theme {
+  --color-primary: #4F46E5;
+  --color-class-a: #EF4444;
+  --color-class-b: #3B82F6;
+  --color-class-c: #22C55E;
+  --color-success: #10B981;
+  --color-warning: #F59E0B;
+  --color-error: #F43F5E;
+}
+
+@layer base {
+  * {
+    @apply border-gray-200;
+  }
+  
+  body {
+    @apply bg-slate-50 text-slate-900 antialiased;
+  }
+  
+  body.dark {
+    @apply bg-slate-900 text-slate-50;
+  }
+}
+
+@layer utilities {
+  .text-balance {
+    text-wrap: balance;
+  }
+}
+
+/* Custom scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+
+::-webkit-scrollbar-track {
+  @apply bg-slate-200 dark:bg-slate-800;
+}
+
+::-webkit-scrollbar-thumb {
+  @apply bg-slate-400 dark:bg-slate-600 rounded-full;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  @apply bg-slate-500 dark:bg-slate-500;
+}
+
+/* Leaflet map styles */
+.leaflet-container {
+  @apply rounded-lg;
+}
+
+/* Drag and drop styles */
+.dragging {
+  @apply opacity-50;
+}
+
+.drop-target {
+  @apply bg-primary/10 border-2 border-dashed border-primary;
+}

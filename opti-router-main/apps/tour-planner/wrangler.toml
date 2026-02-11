@@ -1,0 +1,14 @@
+name = "tour-planner"
+main = "./dist/_worker.js/index.js"
+compatibility_date = "2025-01-01"
+compatibility_flags = ["nodejs_compat_v2"]
+
+[assets]
+directory = "./dist"
+binding = "ASSETS"
+
+[[d1_databases]]
+binding = "DB"
+database_name = "tour_planner_db"
+database_id = "c6c9fe2e839a026d2bc28c3710008b8d91b43bb2bed7c7b18fa3ea4062dfb1a0"
+migrations_dir = "../../packages/tour-planner-db/migrations"

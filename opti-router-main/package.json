@@ -1,0 +1,21 @@
+{
+  "name": "sparsh_pearl",
+  "private": true,
+  "workspaces": [
+    "apps/*",
+    "packages/*"
+  ],
+  "scripts": {
+    "db:setup": "bun --filter tour-planner-db db:setup",
+    "db:setup:local": "bun --filter tour-planner-db db:setup:local",
+    "db:generate": "bun --filter tour-planner-db db:generate",
+    "db:seed": "DB_URL=file:./apps/tour-planner/.wrangler/state/v3/d1/miniflare-D1DatabaseObject/c6c9fe2e839a026d2bc28c3710008b8d91b43bb2bed7c7b18fa3ea4062dfb1a0.sqlite bun ./packages/tour-planner-db/src/seed-runner.ts",
+    "db:migrate": "bun --filter ./apps/tour-planner db:migrate",
+    "db:migrate:local": "bun --filter ./apps/tour-planner db:migrate:local"
+  },
+  "overrides": {
+    "vite": "7.3.1",
+    "@vitejs/plugin-react": "5.0.2",
+    "@tailwindcss/vite": "4.1.0"
+  }
+}

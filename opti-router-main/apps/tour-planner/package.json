@@ -1,0 +1,39 @@
+{
+  "name": "tour-planner",
+  "private": true,
+  "version": "0.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "astro dev",
+    "build": "astro build",
+    "preview": "astro preview",
+    "astro": "astro",
+    "db:migrate": "wrangler d1 migrations apply tour_planner_db",
+    "cf:dev": "wrangler dev",
+    "cf:deploy": "astro build && wrangler deploy",
+    "cf:tail": "wrangler tail"
+  },
+  "dependencies": {
+    "@astrojs/cloudflare": "^12.6.12",
+    "@astrojs/react": "^4.4.2",
+    "@google/genai": "^1.40.0",
+    "astro": "^5.17.1",
+    "drizzle-orm": "^0.45.1",
+    "lucide-react": "^0.563.0",
+    "react": "^19.2.4",
+    "react-dom": "^19.2.4",
+    "react-router-dom": "^7.13.0",
+    "recharts": "^3.7.0",
+    "tour-planner-db": "workspace:*"
+  },
+  "devDependencies": {
+    "@cloudflare/workers-types": "^4.20250214.0",
+    "@tailwindcss/vite": "^4.1.0",
+    "@types/node": "^22.14.0",
+    "@types/react": "^19.2.13",
+    "@types/react-dom": "^19.2.3",
+    "tailwindcss": "^4.0.0",
+    "typescript": "~5.8.2",
+    "wrangler": "^4.63.0"
+  }
+}
